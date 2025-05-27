@@ -1,1 +1,1 @@
-Welcome to the github-wiki-testing wiki!
+Welcome to Graduate Thesis Documentation! This is where I store every document, diagrams related to my Graduate Thesis
